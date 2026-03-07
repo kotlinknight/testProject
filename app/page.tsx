@@ -170,7 +170,7 @@ export default function Home() {
       <main className="relative mx-auto flex w-full max-w-6xl flex-col gap-6">
         <header className="rounded-3xl border border-white/50 bg-white/75 p-6 shadow-[0_20px_80px_-35px_rgba(20,50,80,0.5)] backdrop-blur">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-sky-700/90">
-            Watch Manager
+            Watch Managerss
           </p>
           <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-900 sm:text-5xl">
             Movies and Series Dashboard
