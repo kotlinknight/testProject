@@ -230,7 +230,7 @@ export default function Home() {
         {favorites.length > 0 && (
           <section className="rounded-3xl border border-rose-100 bg-rose-50/80 p-5 sm:p-6">
             <h2 className="text-xl font-extrabold text-rose-900">
-              Favorite Picksssss
+              Favorite PicksssssPSSSSSS
             </h2>
             <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {favorites.map((item) => (
